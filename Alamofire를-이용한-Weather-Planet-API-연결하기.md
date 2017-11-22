@@ -26,7 +26,7 @@ func requestREST() {
 ```
 
 ###  App Transport Security Setting
-[image:99758C34-FDB2-4216-BBC3-BDD1C6552741-425-000131DA81F135D8/스크린샷 2017-11-14 오후 12.48.31.png]
+![](https://github.com/baecheese/WeatherForecast/blob/master/Plan/App%20Transport%20Security%20Setting.png?raw=true)
 * 위의 방법은 모든 HTTP를 허용하는 방법이므로 실제 사용에서는 적합하지 않음
 * 참고 - [블로가 되어 날아보자 iOS iOS9 App Transport Security 설정법](http://blowmj.tistory.com/entry/iOS-iOS9-App-Transport-Security-%EC%84%A4%EC%A0%95%EB%B2%95)
 
