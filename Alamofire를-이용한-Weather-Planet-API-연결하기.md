@@ -5,24 +5,24 @@
 ## Request
 ``` Swift
 func requestREST() {
-        let weatherURL = "http://apis.skplanetx.com/weather/current/minutely"
-        let header : HTTPHeaders = ["appKey" : "c7c387b5-f5f7-3342-91dd-ae532e67ced7"]
-        let parameters = ["version" : "1",
-                     "city" : "서울",
-                     "county" : "강남구",
-                     "village" : "도곡동"]
+  let weatherURL = "http://apis.skplanetx.com/weather/current/minutely"
+  let header : HTTPHeaders = ["appKey" : "c7c387b5-f5f7-3342-91dd-ae532e67ced7"]
+  let parameters = ["version" : "1",
+                   "city" : "서울",
+                   "county" : "강남구",
+                   "village" : "도곡동"]
         
-        Alamofire.request(weatherURL, method: .get, parameters: parameters,
-                          encoding: URLEncoding.default, headers: header)
-							 .responseJSON { (response) in
-                            switch response.result {
-                            case .success(let JSON):
-                                print("🌈 Success with JSON : \(JSON)")
-                            case .failure(let error):
-                                print("😈 Failure with error : \(error)")
-                            }
-        }
-    }
+  Alamofire.request(weatherURL, method: .get, parameters: parameters,
+                    encoding: URLEncoding.default, headers: header)
+                    .responseJSON { (response) in
+                        switch response.result {
+                        case .success(let JSON):
+                          print("🌈 Success with JSON : \(JSON)")
+                        case .failure(let error):
+                            print("😈 Failure with error : \(error)")
+                        }
+                    }
+}
 ```
 
 ###  App Transport Security Setting
@@ -31,7 +31,7 @@ func requestREST() {
 * 참고 - [블로가 되어 날아보자 iOS iOS9 App Transport Security 설정법](http://blowmj.tistory.com/entry/iOS-iOS9-App-Transport-Security-%EC%84%A4%EC%A0%95%EB%B2%95)
 
 ## Response
-``` JSON
+```
 🌈 Success with JSON :  {
     common =     {
         alertYn = Y;
